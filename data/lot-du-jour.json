@@ -1,83 +1,8 @@
 {
- "genere_le": "2026-12-02T08:58:31.867554+00:00",
+ "genere_le": "2026-12-02T08:59:45.724976+00:00",
  "date_du_lot": "2026-12-02",
  "departement": "59",
  "candidats_restants": 0,
- "nombre": 6,
- "candidats": [
-  {
-   "siren": "133289280",
-   "type": "creation",
-   "date_reference": "2027-01-01",
-   "ville": "Le Cateau-Cambrésis",
-   "cp": "59360",
-   "activite": "l'exploitation de tous commerce de salon de coiffure masculin et féminin, la vente de tous produits et accessoires rattachés à ces activités. le morpho-visagisme.",
-   "enseigne": null,
-   "nom_societe": "ENTRE NOUS",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602291101"
-  },
-  {
-   "siren": "419679675",
-   "type": "creation",
-   "date_reference": "2026-12-08",
-   "ville": "Saint-Saulve",
-   "cp": "59880",
-   "activite": "Coiffure mixte en salon. Vente en magasin de produits de coiffure - maquillage - bijoux fantaisies - Maroquinnerie - et autres produits de beauté et cosmétiques.",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602311516"
-  },
-  {
-   "siren": "133171967",
-   "type": "creation",
-   "date_reference": "2026-12-01",
-   "ville": "Vieux-Condé",
-   "cp": "59690",
-   "activite": "Coiffure et prothésiste Ongulaire. Vente de produits capillaires et accessoires et bijoux",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602311521"
-  },
-  {
-   "siren": "132675026",
-   "type": "creation",
-   "date_reference": "2026-12-01",
-   "ville": "LOMME",
-   "cp": "59160",
-   "activite": "Carrosserie et entretien automobile,remplacement de pare-brise",
-   "enseigne": null,
-   "nom_societe": "D.F CARROSSERIE",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602311584"
-  },
-  {
-   "siren": "903219764",
-   "type": "creation",
-   "date_reference": "2026-11-30",
-   "ville": "Roubaix",
-   "cp": "59100",
-   "activite": "Livraisons de repas pour les restaurants",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602311557",
-   "naf": "53.20Z",
-   "etat": "A"
-  },
-  {
-   "siren": "132768896",
-   "type": "creation",
-   "date_reference": "2026-11-10",
-   "ville": "Tourcoing",
-   "cp": "59200",
-   "activite": "L'exploitation d'une activité de restauration rapide, à emporter ou en livraison, directement ou par l'intermédiaire de Plateformes de livraison.Et plus généralement, toutes opérations commerciales, financières, mobilières ou immobilières se rattachant directement ou indirectement à cet objet ou sus",
-   "enseigne": null,
-   "nom_societe": "LES FILOCHES",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602311589"
-  }
- ]
+ "nombre": 0,
+ "candidats": []
 }
