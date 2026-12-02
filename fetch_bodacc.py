@@ -15,6 +15,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, timedelta, datetime, timezone
@@ -44,7 +45,12 @@ EXCLU = re.compile(
     re.I)
 
 
-def get_json(url, params, essais=3, delai=60):
+def get_json(url, params, essais=6, delai=60):
+    """Appel JSON robuste : réessaie en attendant de plus en plus longtemps.
+
+    En cas d'erreur 429 (trop de requêtes) ou 5xx, respecte l'en-tête Retry-After
+    s'il est fourni, sinon attend 30 s, 60 s, 90 s… (environ 7 min 30 au total).
+    """
     full = url + "?" + urllib.parse.urlencode(params)
     for i in range(essais):
         try:
@@ -53,8 +59,16 @@ def get_json(url, params, essais=3, delai=60):
         except Exception as e:  # noqa: BLE001
             if i == essais - 1:
                 raise
-            print(f"Nouvel essai après erreur : {e}")
-            time.sleep(5 * (i + 1))
+            attente = 30 * (i + 1) if essais > 1 else 0
+            if isinstance(e, urllib.error.HTTPError):
+                if e.code in (400, 401, 403, 404):
+                    raise  # erreur définitive : inutile de réessayer
+                try:
+                    attente = min(300, max(attente, int(e.headers.get("Retry-After") or 0)))
+                except ValueError:
+                    pass
+            print(f"Nouvel essai ({i + 2}/{essais}) dans {attente} s après erreur : {e}")
+            time.sleep(attente)
 
 
 def champ_json(value):
@@ -95,6 +109,7 @@ def annonces_bodacc():
         tout.extend(res)
         print(f"BODACC : page {offset // 100 + 1}, {len(tout)}/{page.get('total_count', '?')} annonces")
         offset += 100
+        time.sleep(1)  # pause entre deux pages pour ne pas saturer l'API BODACC
         if not res or offset >= page.get("total_count", 0) or offset >= 9900:
             break
     return tout
