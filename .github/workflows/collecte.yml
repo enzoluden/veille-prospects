@@ -2,11 +2,16 @@ name: Collecte BODACC Nord
 
 on:
   schedule:
-    # GitHub peut retarder les tâches programmées de plusieurs heures :
-    # on lance donc tôt, avec un second essai de secours.
-    - cron: "17 3 * * 1-5"   # ~4h17 heure de Paris en hiver (5h17 en été)
-    - cron: "47 4 * * 1-5"   # secours ~5h47 : ne fait rien si le lot du jour existe déjà
-  workflow_dispatch: {}      # lancement manuel possible depuis l'onglet Actions
+    # GitHub saute parfois des lancements programmés (aucune exécution le 03/12) :
+    # on multiplie les créneaux. Chacun ne fait rien si le lot du jour existe déjà.
+    - cron: "17,47 3-5 * * 1-5"   # 4h17, 4h47, 5h17, 5h47, 6h17, 6h47 (Paris, hiver)
+    - cron: "12 6 * * 1-5"        # dernier essai ~7h12 (Paris, hiver)
+  workflow_dispatch:               # lancement manuel depuis l'onglet Actions
+    inputs:
+      forcer:
+        description: "Refaire la collecte même si le lot du jour existe (écrase le lot)"
+        type: boolean
+        default: false
   push:                      # relance automatique quand le robot lui-même est modifié
     branches: [main]
     paths: ["fetch_bodacc.py", ".github/workflows/**"]
@@ -31,10 +36,10 @@ jobs:
         run: |
           AUJ=$(date -u +%F)
           DEJA=false
-          if [ "${{ github.event_name }}" = "schedule" ] && [ -f data/lot-du-jour.json ] \
+          if [ "${{ inputs.forcer }}" != "true" ] && [ -f data/lot-du-jour.json ] \
              && grep -q "\"date_du_lot\": \"$AUJ\"" data/lot-du-jour.json; then
             DEJA=true
-            echo "Lot du $AUJ déjà présent : rien à faire."
+            echo "Lot du $AUJ déjà présent : rien à faire (pour forcer : lancement manuel avec « forcer »)."
           fi
           echo "deja=$DEJA" >> "$GITHUB_OUTPUT"
 
@@ -83,3 +88,4 @@ jobs:
           git diff --cached --quiet || git commit -m "Collecte BODACC du $(date +%F)"
           git pull --rebase -q || true
           git push
+
