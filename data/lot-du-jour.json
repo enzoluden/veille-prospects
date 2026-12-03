@@ -1,8 +1,111 @@
 {
- "genere_le": "2026-12-02T08:59:45.724976+00:00",
- "date_du_lot": "2026-12-02",
+ "genere_le": "2026-12-03T09:35:32.346221+00:00",
+ "date_du_lot": "2026-12-03",
  "departement": "59",
- "candidats_restants": 0,
- "nombre": 0,
- "candidats": []
+ "candidats_restants": 3,
+ "nombre": 8,
+ "candidats": [
+  {
+   "siren": "524959707",
+   "type": "creation",
+   "date_reference": "2026-11-19",
+   "ville": "Attiches",
+   "cp": "59551",
+   "activite": "Chauffagiste - Plombier - Vente de matériels liés à l'activité de plombier-chauffagiste",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321423"
+  },
+  {
+   "siren": "133486274",
+   "type": "reprise",
+   "date_reference": "2026-11-19",
+   "ville": "Cambrai",
+   "cp": "59400",
+   "activite": "débit de boissons, café bar tabac brasserie française des jeux, loto presse.",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321469"
+  },
+  {
+   "siren": "133028589",
+   "type": "creation",
+   "date_reference": "2026-11-18",
+   "ville": "Lille",
+   "cp": "59000",
+   "activite": "Vente de vêtements et articles de mode",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321432"
+  },
+  {
+   "siren": "132959909",
+   "type": "creation",
+   "date_reference": "2026-11-18",
+   "ville": "Villeneuve-d'Ascq",
+   "cp": "59650",
+   "activite": "Restauration rapide, restauration indienne",
+   "enseigne": null,
+   "nom_societe": "Fast Food India",
+   "entreprise_individuelle": false,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321455"
+  },
+  {
+   "siren": "130049034",
+   "type": "reprise",
+   "date_reference": "2026-11-17",
+   "ville": "Esquelbecq",
+   "cp": "59470",
+   "activite": "Le fonds artisanal et commercial de boucherie-charcuterie, connu sous le nom de \"BOUCHERIE BARBEZ.",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321355",
+   "naf": "00.00Z",
+   "etat": "A"
+  },
+  {
+   "siren": "132999707",
+   "type": "creation",
+   "date_reference": "2026-11-12",
+   "ville": "Wavrin",
+   "cp": "59136",
+   "activite": "Travaux de maçonnerie générale",
+   "enseigne": null,
+   "nom_societe": "RANDAZZO RENOV'",
+   "entreprise_individuelle": false,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321463"
+  },
+  {
+   "siren": "132839366",
+   "type": "creation",
+   "date_reference": "2026-11-12",
+   "ville": "Escaudain",
+   "cp": "59124",
+   "activite": "Brasserie restauration traditionnelle sans vente de boissons alcoolisées",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321367",
+   "naf": "56.10A",
+   "etat": "A"
+  },
+  {
+   "siren": "107668238",
+   "type": "reprise",
+   "date_reference": "2026-11-03",
+   "ville": "Beuvrages",
+   "cp": "59192",
+   "activite": "Coiffure. Esthétique et bien être",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602321358",
+   "naf": "00.00Z",
+   "etat": "A"
+  }
+ ]
 }
