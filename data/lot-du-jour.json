@@ -1,63 +1,8 @@
 {
- "genere_le": "2026-12-14T09:25:32.598597+00:00",
- "date_du_lot": "2026-12-14",
+ "genere_le": "2026-12-15T01:25:56.261342+00:00",
+ "date_du_lot": "2026-12-15",
  "departement": "59",
- "candidats_restants": 3,
- "nombre": 4,
- "candidats": [
-  {
-   "siren": "133009092",
-   "type": "creation",
-   "date_reference": "2026-12-14",
-   "ville": "Villeneuve-d'Ascq",
-   "cp": "59650",
-   "activite": "Boulangerie Pâtisserie.",
-   "enseigne": "Boulangerie des Traditions",
-   "nom_societe": "Tradition Was",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391612"
-  },
-  {
-   "siren": "105428767",
-   "type": "creation",
-   "date_reference": "2026-12-01",
-   "ville": "Vred",
-   "cp": "59870",
-   "activite": "réparation de carrosseries industrielles. prestations commerciales de multiservices et d'entretien courant auprès des professionnels et particuliers. petits travaux de bricolage, montage, maintenance légère des locaux et entretiens courant des extérieurs (tonte, débroussaillage, taille de haies etc)",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391629",
-   "naf": "45.20B",
-   "etat": "A"
-  },
-  {
-   "siren": "133290577",
-   "type": "creation",
-   "date_reference": "2026-12-01",
-   "ville": "Loos",
-   "cp": "59120",
-   "activite": "Exploitation de friteries, crêperies, boulangerie-pâtisserie-Viennoiseries, licence petite restauration et débit de boissons dans le cadre des repas, brasserie, restaurant, service traiteur.",
-   "enseigne": "ET PATATI !",
-   "nom_societe": "PATATI LOOS",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391608",
-   "naf": "56.10C",
-   "etat": "A"
-  },
-  {
-   "siren": "133556498",
-   "type": "creation",
-   "date_reference": "2026-11-27",
-   "ville": "Hestrud",
-   "cp": "59740",
-   "activite": "Vente de boissons non alcoolisées en ambulant - restauration rapide en ambulant",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602391557",
-   "naf": "56.10C",
-   "etat": "A"
-  }
- ]
+ "candidats_restants": 0,
+ "nombre": 0,
+ "candidats": []
 }
