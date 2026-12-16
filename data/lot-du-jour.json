@@ -1,8 +1,101 @@
 {
- "genere_le": "2026-12-15T01:25:56.261342+00:00",
- "date_du_lot": "2026-12-15",
+ "genere_le": "2026-12-16T02:14:17.143850+00:00",
+ "date_du_lot": "2026-12-16",
  "departement": "59",
  "candidats_restants": 0,
- "nombre": 0,
- "candidats": []
+ "nombre": 7,
+ "candidats": [
+  {
+   "siren": "133723114",
+   "type": "creation",
+   "date_reference": "2027-01-02",
+   "ville": "Taisnières-sur-Hon",
+   "cp": "59570",
+   "activite": "Épicerie fine en ambulant (produits grec). Épicerie fine (produits grec)",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401553",
+   "naf": "47.81Z",
+   "etat": "A"
+  },
+  {
+   "siren": "133680090",
+   "type": "creation",
+   "date_reference": "2027-01-01",
+   "ville": "Roncq",
+   "cp": "59223",
+   "activite": "Restauration rapide d'aliments et boissons à consommer sur place et à emporter sans vente d'alcool",
+   "enseigne": null,
+   "nom_societe": "La Belge Frite",
+   "entreprise_individuelle": false,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401594",
+   "naf": "56.10C",
+   "etat": "A"
+  },
+  {
+   "siren": "133512798",
+   "type": "creation",
+   "date_reference": "2026-12-28",
+   "ville": "Lomme",
+   "cp": "59160",
+   "activite": "Fabrication artisanale de poteries et objets décoratifs ou utilitaires en céramique réalisés à la main : tasses, bols, Mugs, vases, plats et objets de décoration. - Vente au détail des produits fabriqués par l'entreprise sur marchés artisanaux, salons, manifestations locales, boutique en ligne et ve",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401573"
+  },
+  {
+   "siren": "133172403",
+   "type": "creation",
+   "date_reference": "2026-11-28",
+   "ville": "Loos",
+   "cp": "59120",
+   "activite": "Vente ambulante de plat, cuisiné traditionnelle, algérien de spécialité culinaire orientale et de pâtisserie artisanal, vente à emporter sur les marchés lors d'évènements ainsi que sur commande activité de restauration ambulante exercée à l'aide d'un camion et tente - Préparation artisanales de cuis",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401582"
+  },
+  {
+   "siren": "951981075",
+   "type": "creation",
+   "date_reference": "2026-11-26",
+   "ville": "Lambersart",
+   "cp": "59130",
+   "activite": "Vente de vêtements chaussures parfums et accessoires de mode - Vente de gâteaux secs et produits alimentaires non réglementes - Livraisons de repas à domicile à vélo - Organisation d'événements commerciaux",
+   "enseigne": null,
+   "nom_societe": null,
+   "entreprise_individuelle": true,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401581",
+   "naf": "47.82Z",
+   "etat": "A"
+  },
+  {
+   "siren": "133450338",
+   "type": "creation",
+   "date_reference": "2026-11-25",
+   "ville": "Hem",
+   "cp": "59510",
+   "activite": "Second œuvre, plâtrerie, peinture - Electricité - plomberie - pose de carrelage et parquet, cuisine",
+   "enseigne": null,
+   "nom_societe": "ALTERA CONSTRUCTION",
+   "entreprise_individuelle": false,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401591"
+  },
+  {
+   "siren": "133622308",
+   "type": "creation",
+   "date_reference": "2026-11-21",
+   "ville": "Denain",
+   "cp": "59220",
+   "activite": "Restauration, Restauration rapide, vente de boissons non alcoolisées, Atelier cuisine.",
+   "enseigne": null,
+   "nom_societe": "A.S",
+   "entreprise_individuelle": false,
+   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602401558",
+   "naf": "56.10C",
+   "etat": "A"
+  }
+ ]
 }
