@@ -1,47 +1,8 @@
 {
- "genere_le": "2026-12-24T10:14:36.698399+00:00",
- "date_du_lot": "2026-12-24",
+ "genere_le": "2026-12-25T10:23:54.337832+00:00",
+ "date_du_lot": "2026-12-25",
  "departement": "59",
- "candidats_restants": 1,
- "nombre": 3,
- "candidats": [
-  {
-   "siren": "134010297",
-   "type": "creation",
-   "date_reference": "2027-01-02",
-   "ville": "Lille",
-   "cp": "59000",
-   "activite": "L'exploitation d'un fonds de commerce de restauration rapide, la préparation et la vente en friterie locale, tous produits de consommations, boissons non alcoolisées et alcoolisées dans le cadre de la petite licence et plus généralement toute activité connexe ou complémentaire sédentaire ou non perm",
-   "enseigne": "Friterie Mestré",
-   "nom_societe": "Lepelletier",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602471462",
-   "naf": "56.10C",
-   "etat": "A"
-  },
-  {
-   "siren": "134437722",
-   "type": "creation",
-   "date_reference": "2027-01-02",
-   "ville": "Le Cateau-Cambrésis",
-   "cp": "59360",
-   "activite": "prestations de soins esthétiques et de bien-être de la personne : soins du visage, modelages esthétiques et de détente du corps. soins des ongles et des pieds à vocation esthétique. vente accessoires de produits cosmétiques.",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602471482"
-  },
-  {
-   "siren": "134156371",
-   "type": "creation",
-   "date_reference": "2026-12-14",
-   "ville": "Hautmont",
-   "cp": "59330",
-   "activite": "Restauration rapide sur place, sans vente d'alcool - Fabrication de plats cuisinés à emporter, sans vente d'alcool",
-   "enseigne": null,
-   "nom_societe": "FOOD HOUSE",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A202602471419"
-  }
- ]
+ "candidats_restants": 0,
+ "nombre": 0,
+ "candidats": []
 }
