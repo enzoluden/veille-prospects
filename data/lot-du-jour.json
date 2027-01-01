@@ -1,35 +1,8 @@
 {
- "genere_le": "2026-12-31T10:44:54.451140+00:00",
- "date_du_lot": "2026-12-31",
+ "genere_le": "2027-01-01T10:58:12.842160+00:00",
+ "date_du_lot": "2027-01-01",
  "departement": "59",
- "candidats_restants": 2,
- "nombre": 2,
- "candidats": [
-  {
-   "siren": "134331453",
-   "type": "creation",
-   "date_reference": "2027-01-02",
-   "ville": "Chéreng",
-   "cp": "59152",
-   "activite": "Tous travaux d'électricité générale, en courant fort et faible et en Domotique, dépannage électrique, pose de borne de recharge pour véhicules électriques (Irve),la réalisation de travaux électriques tertiaires et industriels, en dépannage comme en travaux neufs - l'achat et la vente de tous produit",
-   "enseigne": null,
-   "nom_societe": "DOMAINE Électricité",
-   "entreprise_individuelle": false,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260251769"
-  },
-  {
-   "siren": "903452175",
-   "type": "reprise",
-   "date_reference": "2026-12-19",
-   "ville": "Roubaix",
-   "cp": "59100",
-   "activite": "Fonds commercial de restauration rapide, vente de plats et toutes boissons sans alcool à consommer que place ou à emporter.",
-   "enseigne": null,
-   "nom_societe": null,
-   "entreprise_individuelle": true,
-   "annonce_bodacc": "https://www.bodacc.fr/pages/annonces-commerciales-detail/?q.id=id:A20260251717",
-   "naf": "56.10C",
-   "etat": "A"
-  }
- ]
+ "candidats_restants": 0,
+ "nombre": 0,
+ "candidats": []
 }
